@@ -1,0 +1,15 @@
+Region 1
+Esperado: 28 | Obtenido: 28
+TEST CORRECTO
+
+Region 2
+Esperado: 36 | Obtenido: 36
+TEST CORRECTO
+
+Region 3
+Esperado: 48 | Obtenido: 48
+TEST CORRECTO
+
+PRODUCTO OBTENIDO: 48384
+PRODUCTO ESPERADO: 48384
+TODOS LOS TESTS CORRECTOS

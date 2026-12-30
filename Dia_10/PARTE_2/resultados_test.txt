@@ -1,0 +1,15 @@
+Region 1
+Robots: 3 | Refugios: 3
+Esperado: 21 | Obtenido: 21
+TEST CORRECTO
+
+Region 2
+Robots: 4 | Refugios: 4
+Esperado: 16 | Obtenido: 16
+TEST CORRECTO
+
+Region 3
+Robots: 3 | Refugios: 3
+Esperado: 34 | Obtenido: 34
+TEST CORRECTO
+
