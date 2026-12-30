@@ -1,20 +1,60 @@
 ============================================================================
 ADVENT OF CODE 2026 - ENTREGA 1/2
-DECLARACIÓN DE AUTORÍA Y USO DE INTELIGENCIA ARTIFICIAL 
-============================================================================ 
+DECLARACIÓN DE AUTORÍA Y USO DE INTELIGENCIA ARTIFICIAL
+============================================================================
 
 Grupo / Integrantes: [MOHAMED AMINE TAGGAA | YASSINE AJARRA | BILAL CHAARA]
 
-¿SE HA UTILIZADO IA EN ESTA ENTREGA? (Marcar una opción): 
-[ ] NO se ha utilizado ninguna herramienta de IA. 
-[X] SÍ se ha utilizado asistencia por IA. 
- 
-EN CASO AFIRMATIVO: 
-- Herramienta(s) usada(s): ChatGPT 
+¿SE HA UTILIZADO IA EN ESTA ENTREGA? (Marcar una opción):
+[ ] NO se ha utilizado ninguna herramienta de IA.
+[X] SÍ se ha utilizado asistencia por IA.
 
-- Uso principal: Explicaciones de conceptos , sintaxis de algunas funciones ...
+EN CASO AFIRMATIVO:
 
- 
-Declaración (marca la casilla)
-[X] Confirmamos que el código compila sin errores y hemos leído y respetamos 
-    las condiciones del Advent of Code que es encuentran en https://adventofcode.com/2026/about 
+- Herramienta(s) usada(s): ChatGPT (OpenAI).
+
+- Uso principal:
+  ChatGPT se ha utilizado de manera puntual como herramienta de apoyo para
+  resolver dudas y facilitar algunas tareas auxiliares. En concreto:
+
+  • Preparación de los tests: ayuda para trasladar los casos y ejemplos de los
+    enunciados a ficheros .cpp, evitando tener que escribirlos manualmente
+    desde cero. La implementación principal de las soluciones ha sido
+    realizada por los integrantes del grupo.
+
+  • Consultas sobre C++: aclaraciones puntuales sobre sintaxis y sobre algunos
+    conceptos del lenguaje, como el funcionamiento de los punteros y la
+    asignación y liberación de memoria dinámica.
+
+  • Revisión lingüística de comentarios: ayuda para afinar la redacción de
+    algunos comentarios del código por motivos lingüísticos, sin modificar
+    su contenido técnico ni la lógica de los programas.
+
+  • Redacción del README: ayuda para preparar un primer borrador y mejorar su
+    redacción. Este apoyo lingüístico también ha sido útil porque los
+    integrantes del grupo no somos hablantes nativos de español y, en
+    ocasiones, necesitamos ayuda para expresar nuestras ideas de forma más
+    natural y clara.
+
+- Prompts principales utilizados:
+  No conservamos un registro literal de los prompts. Los tres integrantes
+  hemos realizado consultas individuales, sencillas y espontáneas, según las
+  dudas que surgían durante el trabajo. Por ello, no incluimos ejemplos
+  textuales que no podamos reproducir con exactitud. Las consultas se
+  limitaron a los propósitos descritos anteriormente.
+
+- Alcance y responsabilidad:
+  El desarrollo de las soluciones, la elección de las técnicas y estructuras
+  de datos y las decisiones de implementación han sido realizados por los
+  integrantes del grupo. ChatGPT se ha utilizado únicamente como apoyo para
+  las tareas auxiliares indicadas, no para sustituir el trabajo de
+  programación del grupo.
+
+  Las explicaciones, sugerencias y textos obtenidos se han revisado antes de
+  utilizarlos y se han adaptado cuando ha sido necesario. El grupo es
+  responsable del código y del contenido final de esta entrega.
+
+Declaración (marca la casilla):
+[X] Confirmamos que el código compila sin errores y hemos leído y respetamos
+    las condiciones del Advent of Code, disponibles en:
+    https://adventofcode.com/2026/about
