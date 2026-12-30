@@ -1,0 +1,3 @@
+Resultado de ejecución:
+Parte 1: 4268
+Parte 2: 35332647
